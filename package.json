@@ -36,7 +36,7 @@
     "glob": "^15.0.8",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.4.1",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "tsdown": "^0.23.10",
     "typescript": "~7.1.2"
   },
